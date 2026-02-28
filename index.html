@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Falco — Premium Gaming & Hosting Website Designer</title>
+  <meta name="description" content="Premium, animated, dark mafia-style UI for gaming and hosting brands. Landing pages, dashboards, pricing, auth UI, and more." />
+
+  <meta property="og:title" content="Falco — Premium Gaming & Hosting Website Designer" />
+  <meta property="og:description" content="Modern, smooth, premium websites for gaming & hosting startups." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="fx">
+    <div class="noise"></div>
+    <div class="vignette"></div>
+    <canvas id="stars"></canvas>
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+  </div>
+
+  <div class="topbar">
+    <div class="progress" id="scrollProgress"></div>
+  </div>
+
+  <header class="header">
+    <div class="container row between center">
+      <a class="brand row center gap-10" href="#home" aria-label="Falco Home">
+        <img src="assets/logo.svg" alt="Falco logo" class="logo" />
+        <div class="brand-text">
+          <div class="brand-name">Falco</div>
+          <div class="brand-tag">Premium UI Studio</div>
+        </div>
+      </a>
+
+      <nav class="nav row center gap-18" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+
+      <div class="row center gap-10">
+        <button class="iconbtn" id="themeToggle" aria-label="Toggle theme"><span class="i" aria-hidden="true">☾</span></button>
+        <button class="iconbtn" id="menuBtn" aria-label="Open menu"><span class="hamburger" aria-hidden="true"></span></button>
+      </div>
+    </div>
+
+    <div class="mobile" id="mobileNav" aria-hidden="true">
+      <div class="mobile-inner">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="main">
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="pill row center gap-10"><span class="dot"></span><span>Dark • Smooth • Premium • Mafia vibe</span></div>
+
+          <h1 class="headline">I design <span class="grad">premium animated</span> websites for <span class="grad2">gaming & hosting</span> brands.</h1>
+
+          <p class="subhead">Landing pages, dashboards, pricing flows, auth UI—built to look expensive and feel fast. Responsive, clean, and optimized for conversions.</p>
+
+          <div class="cta row gap-12 wrap">
+            <a class="btn" href="#contact">Get a Quote</a>
+            <a class="btn btn-ghost" href="#work">View Work</a>
+            <button class="btn btn-ghost" id="copyDiscord">Copy Discord</button>
+          </div>
+
+          <div class="stats row gap-14 wrap">
+            <div class="stat"><div class="k">48h</div><div class="v">Typical first draft</div></div>
+            <div class="stat"><div class="k">A+</div><div class="v">UI polish & motion</div></div>
+            <div class="stat"><div class="k">100%</div><div class="v">Responsive layouts</div></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="glasscard mock" data-reveal>
+            <div class="mock-top row between center">
+              <div class="row center gap-8"><span class="c red"></span><span class="c yellow"></span><span class="c green"></span></div>
+              <div class="row center gap-8 mono small"><span class="badge">LIVE UI</span><span class="muted">/dashboard</span></div>
+            </div>
+
+            <div class="mock-body">
+              <div class="row between center">
+                <div class="row center gap-10">
+                  <div class="avatar"></div>
+                  <div><div class="mono small muted">Welcome back</div><div class="h3">Falco Panel</div></div>
+                </div>
+                <div class="row gap-8"><div class="chip">CPU</div><div class="chip">RAM</div><div class="chip">DISK</div></div>
+              </div>
+
+              <div class="grid-2 gap-12 mt-16">
+                <div class="mini">
+                  <div class="row between center"><div class="mono small muted">Usage</div><div class="mono small">0.17%</div></div>
+                  <div class="bar"><span style="width: 34%"></span></div>
+                  <div class="mono small muted mt-10">Smooth progress animations</div>
+                </div>
+                <div class="mini">
+                  <div class="row between center"><div class="mono small muted">Servers</div><div class="mono small">3 active</div></div>
+                  <div class="list">
+                    <div class="li"><span class="ping"></span> Node.js Bot <span class="muted">• Running</span></div>
+                    <div class="li"><span class="ping warn"></span> Minecraft <span class="muted">• Starting</span></div>
+                    <div class="li"><span class="ping"></span> Python API <span class="muted">• Running</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-16 row between center">
+                <div class="mono small muted">Payments</div>
+                <div class="row gap-10"><div class="tag">Stripe-ready</div><div class="tag">UPI-ready</div><div class="tag">Auto plan unlock</div></div>
+              </div>
+
+              <div class="mt-14 grid-3 gap-10">
+                <div class="tile"><div class="tile-k">Starter</div><div class="tile-v">₹199/mo</div></div>
+                <div class="tile"><div class="tile-k">Pro</div><div class="tile-v">₹499/mo</div></div>
+                <div class="tile"><div class="tile-k">Ultra</div><div class="tile-v">₹999/mo</div></div>
+              </div>
+            </div>
+
+            <div class="shine" aria-hidden="true"></div>
+          </div>
+
+          <div class="floating row gap-10">
+            <div class="floatcard" data-reveal>
+              <div class="mono small muted">Core stack</div>
+              <div class="row gap-8 wrap mt-8"><span class="pill2">Next.js</span><span class="pill2">Tailwind</span><span class="pill2">Framer Motion</span><span class="pill2">Clerk</span><span class="pill2">Stripe</span></div>
+            </div>
+            <div class="floatcard" data-reveal>
+              <div class="mono small muted">Design style</div>
+              <div class="row gap-8 wrap mt-8"><span class="pill2">Dark</span><span class="pill2">Glow</span><span class="pill2">Glass</span><span class="pill2">Smooth</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="Highlights"><div class="track">
+        <span>⚡ Smooth motion</span><span>✦ Premium dark UI</span><span>🛡️ Secure auth UI</span><span>💳 Payments ready</span><span>📱 Responsive</span>
+        <span>⚡ Smooth motion</span><span>✦ Premium dark UI</span><span>🛡️ Secure auth UI</span><span>💳 Payments ready</span><span>📱 Responsive</span>
+      </div></div>
+    </section>
+
+    <section id="work" class="section container">
+      <div class="section-head"><h2 class="title">Featured Work</h2><p class="muted">Portfolio-style mockups you can show to clients (replace screenshots anytime).</p></div>
+      <div class="cards grid-3 gap-14">
+        <article class="card" data-reveal><div class="card-top"><div class="thumb t1"></div></div><div class="card-body"><h3>Hosting Landing</h3><p class="muted">Pricing + features + CTA flow with conversion-focused layout.</p><div class="row gap-10 wrap mt-10"><span class="pill3">Landing</span><span class="pill3">Pricing</span><span class="pill3">Animations</span></div></div></article>
+        <article class="card" data-reveal><div class="card-top"><div class="thumb t2"></div></div><div class="card-body"><h3>Client Dashboard</h3><p class="muted">Clean cards, smooth charts, and premium panel UI.</p><div class="row gap-10 wrap mt-10"><span class="pill3">Dashboard</span><span class="pill3">UI</span><span class="pill3">Responsive</span></div></div></article>
+        <article class="card" data-reveal><div class="card-top"><div class="thumb t3"></div></div><div class="card-body"><h3>Auth Pages</h3><p class="muted">Login/signup pages styled to match your brand (no “secured by …” look).</p><div class="row gap-10 wrap mt-10"><span class="pill3">Auth UI</span><span class="pill3">Branding</span><span class="pill3">Polish</span></div></div></article>
+      </div>
+      <div class="note mt-18" data-reveal><div class="row between center wrap gap-10"><div><div class="h3">Want this look for your brand?</div><div class="muted">I’ll match your logo/colors and deliver a full responsive build.</div></div><a class="btn btn-sm" href="#pricing">See pricing</a></div></div>
+    </section>
+
+    <section id="services" class="section container">
+      <div class="section-head"><h2 class="title">Services</h2><p class="muted">Pick what you need—start small and upgrade later.</p></div>
+      <div class="grid-3 gap-14">
+        <div class="service" data-reveal><div class="service-ic">✦</div><h3>Premium Landing</h3><p class="muted">Hero, features, pricing, FAQ, contact—optimized for conversions.</p><ul class="list2"><li>Dark & light theme</li><li>Smooth scroll + reveals</li><li>Mobile responsive</li></ul></div>
+        <div class="service" data-reveal><div class="service-ic">⚡</div><h3>Dashboard UI</h3><p class="muted">Modern panels for hosting, bots, servers & subscriptions.</p><ul class="list2"><li>Cards + tables</li><li>Usage widgets</li><li>Premium transitions</li></ul></div>
+        <div class="service" data-reveal><div class="service-ic">🛡️</div><h3>Auth + Payment Flow</h3><p class="muted">Login/signup screens + checkout UX (integration-ready).</p><ul class="list2"><li>Google login UI</li><li>Pricing → checkout</li><li>Success redirect</li></ul></div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section container">
+      <div class="section-head"><h2 class="title">Pricing</h2><p class="muted">Simple packages you can start selling today.</p></div>
+      <div class="pricing grid-3 gap-14">
+        <div class="price" data-reveal><div class="price-top row between center"><div><div class="mono small muted">Starter</div><div class="price-amt">₹1,999</div></div><span class="tag hot">Fast</span></div><ul class="list2"><li>1-page premium landing</li><li>Mobile responsive</li><li>Basic animations</li><li>Delivery: 2–3 days</li></ul><a class="btn btn-sm btn-ghost" href="#contact">Choose Starter</a></div>
+        <div class="price best" data-reveal><div class="ribbon">Most Popular</div><div class="price-top row between center"><div><div class="mono small muted">Pro</div><div class="price-amt">₹4,999</div></div><span class="tag">Premium</span></div><ul class="list2"><li>Landing + pricing + FAQ</li><li>Theme toggle (dark/light)</li><li>Premium motion (smooth)</li><li>Delivery: 3–5 days</li></ul><a class="btn btn-sm" href="#contact">Choose Pro</a></div>
+        <div class="price" data-reveal><div class="price-top row between center"><div><div class="mono small muted">Ultra</div><div class="price-amt">₹9,999</div></div><span class="tag">Panel</span></div><ul class="list2"><li>Landing + dashboard UI kit</li><li>Auth UI pages</li><li>Checkout UX screens</li><li>Delivery: 7–10 days</li></ul><a class="btn btn-sm btn-ghost" href="#contact">Choose Ultra</a></div>
+      </div>
+      <div class="tiny muted mt-14">Note: This portfolio is a UI showcase. Real integrations (auth/payment/database) require a backend + provider keys.</div>
+    </section>
+
+    <section id="faq" class="section container">
+      <div class="section-head"><h2 class="title">FAQ</h2><p class="muted">Quick answers clients usually ask.</p></div>
+      <div class="faq grid-2 gap-14">
+        <details class="qa" open data-reveal><summary>Do you provide both dark and light theme?</summary><p class="muted">Yes. This site already includes a theme toggle. I can match your brand colors too.</p></details>
+        <details class="qa" data-reveal><summary>Can you create login + Google login + payments?</summary><p class="muted">I can build the full UI and integration-ready flow. For real payments and auth, you’ll connect providers like Clerk/NextAuth and Stripe/UPI gateways.</p></details>
+        <details class="qa" data-reveal><summary>Will it work on mobile?</summary><p class="muted">Yes—responsive layouts included, tested for desktop + mobile.</p></details>
+        <details class="qa" data-reveal><summary>How fast is delivery?</summary><p class="muted">Typically 48h for first draft, then 1–2 revisions to finalize.</p></details>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="section-head"><h2 class="title">Contact</h2><p class="muted">Send details and I’ll reply with the best plan + timeline.</p></div>
+      <div class="contact grid-2 gap-14">
+        <div class="contact-card" data-reveal>
+          <div class="h3">Quick message</div>
+          <p class="muted">This form opens your email app. (No backend needed.)</p>
+          <form id="contactForm" class="form">
+            <label><span>Project type</span><select name="type"><option>Hosting website</option><option>Gaming website</option><option>Dashboard UI</option><option>Landing page</option></select></label>
+            <label><span>Budget</span><select name="budget"><option>₹1,999 – ₹4,999</option><option>₹5,000 – ₹9,999</option><option>₹10,000+</option></select></label>
+            <label><span>Message</span><textarea name="msg" rows="4" placeholder="Tell me what you want (pages, theme, features)..."></textarea></label>
+            <div class="row gap-10 wrap"><button class="btn btn-sm" type="submit">Send Email</button><button class="btn btn-sm btn-ghost" type="button" id="copyEmail">Copy Email</button></div>
+            <div class="tiny muted">Tip: Add your Discord username in the message for faster chat.</div>
+          </form>
+        </div>
+        <div class="contact-card" data-reveal>
+          <div class="h3">Direct</div>
+          <p class="muted">Use any method below:</p>
+          <div class="direct">
+            <div class="direct-item"><div class="mono small muted">Email</div><div class="row between center gap-10"><div class="strong" id="emailText">yourname@email.com</div><button class="iconbtn" data-copy="#emailText" aria-label="Copy email">⧉</button></div></div>
+            <div class="direct-item"><div class="mono small muted">Discord</div><div class="row between center gap-10"><div class="strong" id="discordText">falco.ui</div><button class="iconbtn" data-copy="#discordText" aria-label="Copy discord">⧉</button></div></div>
+            <div class="direct-item"><div class="mono small muted">Timezone</div><div class="strong">India (IST)</div></div>
+          </div>
+          <div class="note mt-14"><div class="mono small muted">What to send</div><div class="muted mt-8">Pages you want, theme preference, any reference links, and your deadline.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer container">
+      <div class="row between center wrap gap-12">
+        <div class="muted">© <span id="year"></span> Falco. Built for a premium look.</div>
+        <div class="row gap-10"><a href="#home" class="muted">Top</a><a href="#pricing" class="muted">Pricing</a><a href="#contact" class="muted">Contact</a></div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
